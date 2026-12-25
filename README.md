@@ -24,10 +24,10 @@ Built on `@baditaflorin/mesh-common`, hosted on GitHub Pages from `docs/`.
 
 1. Open the [live app](https://baditaflorin.github.io/mesh-ranked-vote/) in one tab.
 2. Tap the question to set one (e.g. "where do we eat?"), then add a few options.
-3. Open the **same URL in a second tab** (or send it to a friend's phone) — both are in room `default`, so the options appear instantly on both.
+3. Open the **same URL in a second tab**, or tap **Invite** and scan the code with a friend's phone — both are then in your room, so the options appear instantly on both.
 4. In each tab, type a name and click options to build a ranking. The **live tally** at the bottom shows each instant-runoff round, eliminations, and the winner — identical on every screen.
 
-The settings drawer (⚙) lets you change the room id so separate groups don't collide.
+A first visit gets a private room of its own, so separate groups don't collide. The settings drawer (⚙) lets you change the room id.
 
 ## Quickstart (local)
 

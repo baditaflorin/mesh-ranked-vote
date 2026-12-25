@@ -217,8 +217,8 @@ function Body({ room, config }: { room: YRoom; config: MeshConfig }) {
         </p>
         {room.peerCount === 0 && ballotList.length <= 1 && (
           <p className="rcv-alone-hint">
-            Just you here — open this link on another device (same room) and you both rank the same
-            options live.
+            Just you here — tap Invite and scan the code with another device, and you both rank the
+            same options live.
           </p>
         )}
       </header>
